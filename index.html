@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Avaliação do Filme Five Nights at Freddy's - O Pesadelo Sem Fim
+    </title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="filme-container">
+      <header class="filme-header">
+        <h1>Five Nights at Freddy's - O Pesadelo Sem Fim</h1>
+        <p class="subtitulo">Ação, Ficção Científica | 2h 30min Lançamento em 2023</p>
+        <a href="blog.html" class="btn-blog"> Ver Blog </a>
+      </header>
+
+      <div class="conteudo-principal">
+        <section class="media-section">
+          <h2>Galeria de Imagens</h2>
+
+          <div class="carousel">
+            <input type="radio" name="slide" id="slide1" checked />
+            <input type="radio" name="slide" id="slide2" />
+            <input type="radio" name="slide" id="slide3" />
+
+            <div class="slides">
+              <div class="slide">
+                <img src="imagem1.png" alt="Cena 1 do filme" />
+              </div>
+              <div class="slide">
+                <img src="imagem2.png" alt="Cena 2 do filme" />
+              </div>
+              <div class="slide">
+                <img src="imagem3.png" alt="Cena 3 do filme" />
+              </div>
+            </div>
+
+            <div class="navigation">
+              <label for="slide1" class="nav-btn"></label>
+              <label for="slide2" class="nav-btn"></label>
+              <label for="slide3" class="nav-btn"></label>
+            </div>
+            <div class="arrows">
+              <label for="slide1" class="arrow prev prev-2"><</label>
+              <label for="slide2" class="arrow prev prev-3"><</label>
+              <label for="slide2" class="arrow next next-1">></label>
+              <label for="slide3" class="arrow next next-2">></label>
+            </div>
+          </div>
+        </section>
+
+        <section class="info-section">
+          <div class="avaliacao">
+            <h2>Nossa Avaliação</h2>
+            <div class="pontuacao">
+              <span class="nota">8.5</span> / 10
+              <div class="estrelas">
+                <span class="estrela">&#9733;</span>
+                <span class="estrela">&#9733;</span>
+                <span class="estrela">&#9733;</span>
+                <span class="estrela">&#9733;</span>
+                <span class="estrela">&#9734;</span>
+              </div>
+            </div>
+            <p class="resumo-avaliacao">
+              "Five Nights at Freddy's - O Pesadelo Sem Fim" é uma obra-prima
+              visual com atuações de tirar o fôlego e um enredo complexo que o
+              manterá na ponta do seu assento. Um filme obrigatório para fãs do
+              gênero.
+            </p>
+          </div>
+
+          <div class="sinopse">
+            <h2>Sinopse</h2>
+            <p>
+              Insira aqui a sinopse detalhada do filme. Por exemplo: Em um
+              futuro distópico, a humanidade depende de um jovem engenheiro para
+              desvendar um mistério que pode salvar ou condenar a civilização. A
+              jornada o levará a confrontar verdades dolorosas e inimigos
+              poderosos, testando seus limites morais e físicos.
+            </p>
+          </div>
+
+          <div class="detalhes">
+            <h3>Detalhes</h3>
+
+            <div class="elenco-fotos">
+              <h4>Direção:</h4>
+              <div class="pessoa">
+                <img
+                  src="diretora.png"
+                  alt="Foto do Diretor [Nome do Diretor]"
+                />
+                <p>Emma Tammi</p>
+              </div>
+
+              <h4>Elenco Principal:</h4>
+              <div class="elenco-principal">
+                <div class="pessoa">
+                  <img src="foto-ator1.png" alt="Foto do Ator 1" />
+                  <p>Josh Hutcherson</p>
+                  <h3>Mike Schidt</h3>
+                </div>
+                <div class="pessoa">
+                  <img src="foto-ator2.png" alt="Foto do Ator 2" />
+                  <p>Matthew Lillard</p>
+                  <h3>Willan Afton, Steve Raglan</h3>
+                </div>
+                <div class="pessoa">
+                  <img src="foto-ator3.png" alt="Foto do Ator 3" />
+                  <p>Elizabeth Lail</p>
+                  <h3>Vanessa Shelly</h3>
+                </div>
+                <div class="pessoa">
+                  <img src="foto-ator4.png" alt="Foto do Ator 1" />
+                  <p>Piper Rubio</p>
+                  <h3>Abbie</h3>
+                </div>
+                <div class="pessoa">
+                  <img src="foto-ator5.png" alt="Foto do Ator 1" />
+                  <p>CoryxKenshin</p>
+                  <h3>Cabbie</h3>
+                </div>
+                <div class="pessoa">
+                  <img src="foto-ator6.png" alt="Foto do Ator 1" />
+                  <p>MatPat</p>
+                  <h3>Ness</h3>
+                </div>
+                <div class="pessoa">
+                  <img src="foto-ator7.png" alt="Foto do Ator 1" />
+                  <p>Kat Conner Sterling</p>
+                  <h3>Max</h3>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+      <section class="comentarios-section">
+        <h2>O que você achou?</h2>
+
+        <form class="form-avaliacao">
+          <div class="form-group">
+            <label for="nome">Seu Nome:</label>
+            <input
+              type="text"
+              id="nome"
+              name="nome"
+              placeholder="Seu nome ou apelido"
+              required
+            />
+          </div>
+
+          <div class="form-group-estrelas">
+            <p>Sua Nota (Estrelas):</p>
+            <div class="rating">
+              <input type="radio" id="star5" name="rating" value="5" /><label
+                for="star5"
+                title="5 estrelas"
+              ></label>
+              <input type="radio" id="star4" name="rating" value="4" /><label
+                for="star4"
+                title="4 estrelas"
+              ></label>
+              <input type="radio" id="star3" name="rating" value="3" /><label
+                for="star3"
+                title="3 estrelas"
+              ></label>
+              <input type="radio" id="star2" name="rating" value="2" /><label
+                for="star2"
+                title="2 estrelas"
+              ></label>
+              <input type="radio" id="star1" name="rating" value="1" /><label
+                for="star1"
+                title="1 estrela"
+              ></label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="comentario">Sua Opinião:</label>
+            <textarea
+              id="comentario"
+              name="comentario"
+              placeholder="Deixe sua opinião detalhada..."
+            ></textarea>
+          </div>
+
+          <button type="submit">Enviar Avaliação</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>

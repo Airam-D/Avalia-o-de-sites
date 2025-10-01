@@ -1,0 +1,490 @@
+/* RESET BÁSICO E TIPOGRAFIA */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Arial", sans-serif;
+}
+
+/* 1. PALETA DE CORES ATUALIZADA PARA O TEMA ESCURO/NEON */
+body {
+  font-family: "Arial", sans-serif;
+  background-color: #1a1a2e; /* Fundo Escuro Principal */
+  color: #f4f4f9; /* Texto Claro */
+  line-height: 1.6;
+}
+
+/* --- ESTILO PARA O BOTÃO 'VER BLOG' --- */
+
+.btn-blog {
+  display: inline-block; /* Permite definir padding e largura */
+  background-color: #bb86fc; /* Cor de destaque (Roxo Elétrico) */
+  color: #1a1a2e; /* Texto escuro para alto contraste no botão */
+  padding: 10px 25px;
+  text-decoration: none; /* Remove o sublinhado padrão do link */
+  border-radius: 5px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  margin-top: 15px; /* Espaçamento do cabeçalho */
+  transition: background-color 0.3s, transform 0.1s;
+  border: none;
+}
+
+.btn-blog:hover {
+  background-color: #9a6adc; /* Cor ligeiramente mais escura no hover */
+  transform: translateY(-1px); /* Pequeno efeito de elevação */
+  box-shadow: 0 4px 8px rgba(187, 134, 252, 0.4); /* Sombra neon */
+}
+
+/* ESTRUTURA PRINCIPAL */
+
+.filme-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.filme-header {
+  text-align: center;
+  margin-bottom: 30px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #3e3e52; /* Borda mais escura */
+}
+
+.filme-header h1 {
+  font-size: 2.5em;
+  color: #bb86fc; /* Título com cor de destaque */
+}
+
+.subtitulo {
+  color: #f4f4f9; /* Subtítulo claro */
+  font-style: italic;
+}
+
+/* LAYOUT PRINCIPAL - USANDO FLEXBOX (COLUNA) */
+
+.conteudo-principal {
+  display: flex;
+  /* ALTERAÇÃO: FORÇA O LAYOUT A SER EM COLUNA (Informações abaixo do carrossel) */
+  flex-direction: column;
+  gap: 30px;
+}
+
+.media-section {
+  width: 100%;
+  min-width: 300px;
+}
+
+.info-section {
+  width: 100%;
+}
+
+/* ESTILOS DE SEÇÃO */
+
+h2 {
+  font-size: 1.8em;
+  color: #bb86fc; /* Cor de destaque (Roxo Elétrico) */
+  margin-top: 20px;
+  margin-bottom: 15px;
+  border-left: 5px solid #cf6679; /* Cor de destaque secundária (Vermelho Neon) */
+  padding-left: 10px;
+}
+
+/* CENTRALIZAÇÃO: Override para manter títulos H2/H4 à esquerda */
+.avaliacao h2,
+.sinopse h2,
+.elenco-fotos h4 {
+  text-align: left;
+}
+
+/* AVALIAÇÃO INTERNA DO SITE */
+
+.avaliacao {
+  background-color: #2c2c42;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  /* CENTRALIZAÇÃO: Centraliza todos os textos e elementos de bloco */
+  text-align: center;
+}
+
+.pontuacao {
+  font-size: 2.5em;
+  font-weight: bold;
+  color: #28a745;
+  display: flex;
+  /* CENTRALIZAÇÃO: Garante que a pontuação fique centralizada */
+  justify-content: center;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.pontuacao .nota {
+  font-size: 1.2em;
+}
+
+.estrelas {
+  color: gold;
+  font-size: 1.2rem;
+}
+
+.estrela {
+  margin: 0 1px;
+}
+
+.resumo-avaliacao {
+  margin-top: 10px;
+  font-style: italic;
+  border-top: 1px solid #3e3e52;
+  padding-top: 10px;
+  text-align: center;
+}
+
+/* SINOPSE / DETALHES */
+.sinopse,
+.detalhes {
+  /* CENTRALIZAÇÃO: Centraliza o texto da sinopse e detalhes */
+  text-align: center;
+}
+
+/* DETALHES UL (garante que a lista fique centralizada) */
+.detalhes ul {
+  list-style: none;
+  padding-left: 0;
+  text-align: center;
+  margin: 0 auto;
+  width: fit-content;
+  margin-top: 15px;
+  border-top: 1px solid #3e3e52;
+  padding-top: 15px;
+}
+
+.detalhes li {
+  margin-bottom: 5px;
+}
+
+/* --- ESTILOS PARA FOTOS DO ELENCO --- */
+
+.elenco-fotos h4 {
+  font-size: 1em;
+  color: #bb86fc; /* Cor de destaque */
+  margin-top: 15px;
+  margin-bottom: 5px;
+  /* O nome da seção "Direção" deve ficar à esquerda */
+  text-align: left;
+}
+
+.elenco-principal {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+  /* CENTRALIZAÇÃO: Centraliza o bloco inteiro de fotos */
+  justify-content: center;
+}
+
+.pessoa {
+  /* CENTRALIZAÇÃO: Centraliza texto dentro de cada item de elenco */
+  text-align: center;
+  flex: 1;
+}
+
+.pessoa img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #cf6679;
+  margin-bottom: 5px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.pessoa p {
+  /* Nome do Ator */
+  font-size: 0.85em;
+  color: #f4f4f9;
+  margin: 0; /* Remove margens para melhor alinhamento */
+}
+
+.pessoa h3 {
+  /* Nome do Personagem (Texto em negrito removido e pequeno) */
+  font-weight: normal; /* Tira o negrito */
+  font-size: 0.75em; /* Deixa pequeno */
+  color: #cf6679;
+  margin: 0;
+}
+
+/* --- FORMULÁRIO DE AVALIAÇÃO DO USUÁRIO --- */
+
+.comentarios-section {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #3e3e52;
+}
+
+.form-avaliacao {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 10px 0;
+}
+
+.form-group label,
+.form-group-estrelas p {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #bb86fc;
+}
+
+.form-avaliacao input[type="text"],
+.form-avaliacao textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #3e3e52;
+  border-radius: 4px;
+  resize: vertical;
+  background-color: #2c2c42;
+  color: #f4f4f9;
+  font-size: 1em;
+}
+
+.form-avaliacao textarea {
+  min-height: 120px;
+}
+
+.form-avaliacao button {
+  background-color: #cf6679;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1.1em;
+  transition: background-color 0.3s;
+}
+
+.form-avaliacao button:hover {
+  background-color: #c82333;
+}
+
+/* --- SISTEMA DE ESTRELAS DE AVALIAÇÃO (RATING) - SOMENTE ESTRELAS INTEIRAS --- */
+
+.form-group-estrelas {
+  margin-bottom: 10px;
+}
+
+.rating {
+  display: flex;
+  flex-direction: row-reverse; /* Ordem da direita para a esquerda */
+  justify-content: flex-end;
+  font-size: 2em;
+  /* NOVO: Centraliza o bloco de estrelas */
+  width: fit-content;
+  margin: 0 auto;
+  line-height: 1;
+}
+
+.rating > input {
+  display: none;
+}
+
+/* Estilo padrão da label (estrela) */
+.rating > label {
+  margin: 0 0.1em; /* Espaçamento simples entre estrelas */
+  padding: 0;
+  cursor: pointer;
+  color: #444; /* Estrela não selecionada */
+  text-shadow: 1px 1px #000;
+  transition: color 0.3s;
+  /* Removido: position: relative, height: 1em, e overflow: hidden (Eram para meia estrela) */
+}
+
+/* Símbolo da estrela inteira não preenchida */
+.rating > label::before {
+  content: "\2605";
+}
+
+/* Efeito de HOVER e SELEÇÃO */
+.rating > input:checked ~ label,
+.rating > label:hover,
+.rating > label:hover ~ label {
+  color: gold;
+  text-shadow: 0 0 5px gold;
+}
+
+/* --- ESTILOS DO CARROSSEL (MANTIDOS) --- */
+.carousel input[type="radio"] {
+  display: none;
+}
+
+.carousel {
+  position: relative;
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto 20px;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.slide {
+  min-width: 100%;
+  height: 400px;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Lógica de Translação do Carrossel */
+#slide1:checked ~ .slides {
+  transform: translateX(0);
+}
+#slide2:checked ~ .slides {
+  transform: translateX(-100%);
+}
+#slide3:checked ~ .slides {
+  transform: translateX(-200%);
+}
+
+/* NAVEGAÇÃO DO CARROSSEL */
+.navigation {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+  z-index: 10;
+}
+
+.nav-btn {
+  width: 10px;
+  height: 10px;
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.nav-btn:hover {
+  background-color: rgba(255, 255, 255, 0.8);
+}
+
+/* Cor ativa do botão de navegação */
+#slide1:checked ~ .navigation label:nth-child(1),
+#slide2:checked ~ .navigation label:nth-child(2),
+#slide3:checked ~ .navigation label:nth-child(3) {
+  background-color: white;
+}
+
+/* SETAS DE NAVEGAÇÃO */
+.arrows {
+  position: absolute;
+  top: 50%;
+  width: 100%;
+  transform: translateY(-50%);
+  padding: 0 10px;
+  box-sizing: border-box;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.arrow {
+  position: absolute;
+  font-size: 30px;
+  color: white;
+  text-shadow: 0 0 5px #000;
+  cursor: pointer;
+  user-select: none;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 5px 15px;
+  border-radius: 50%;
+  transition: background-color 0.3s;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: auto;
+}
+
+.arrow:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.arrow.prev {
+  left: 10px;
+}
+.arrow.next {
+  right: 10px;
+}
+
+/* Lógica para mostrar as setas corretas */
+#slide1:checked ~ .arrows .next-1 {
+  opacity: 1;
+  visibility: visible;
+}
+#slide2:checked ~ .arrows .prev-2,
+#slide2:checked ~ .arrows .next-2 {
+  opacity: 1;
+  visibility: visible;
+}
+#slide3:checked ~ .arrows .prev-3 {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* --- RESPONSIVIDADE (MANTIDA) --- */
+
+@media (max-width: 992px) {
+  .conteudo-principal {
+    flex-direction: column;
+  }
+
+  .media-section,
+  .info-section {
+    flex: auto;
+    max-width: 100%;
+  }
+
+  .info-section {
+    order: -1;
+  }
+
+  .slide {
+    height: 350px;
+  }
+}
+
+@media (max-width: 576px) {
+  .filme-header h1 {
+    font-size: 2em;
+  }
+
+  .slide {
+    height: 250px;
+  }
+
+  .pontuacao {
+    font-size: 2em;
+  }
+}
+
+@media (max-width: 500px) {
+  .elenco-principal {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 10px;
+  }
+  .pessoa {
+    flex-shrink: 0;
+    width: 90px;
+  }
+}
